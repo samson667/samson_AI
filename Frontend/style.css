@@ -1,5 +1,5 @@
 :root {
-  --bg: #07080c;
+  --bg: #050609;
   --surface: rgba(255,255,255,.035);
   --border: rgba(255,255,255,.08);
   --text: #eceef4;
@@ -37,9 +37,9 @@ body {
   position: absolute; width: 520px; height: 520px; border-radius: 50%; filter: blur(110px); opacity: .22;
   animation: drift 18s ease-in-out infinite alternate;
 }
-.aurora i:nth-child(1) { background: var(--c2); top: -180px; left: 12%; }
-.aurora i:nth-child(2) { background: var(--c3); top: 30%; right: -160px; animation-delay: -6s; }
-.aurora i:nth-child(3) { background: var(--c4); bottom: -240px; left: 30%; animation-delay: -12s; opacity: .14; }
+.aurora i:nth-child(1) { background: #1e3a8a; top: -200px; left: 14%; opacity: .16; }
+.aurora i:nth-child(2) { background: #0f4c5c; top: 32%; right: -180px; animation-delay: -6s; opacity: .14; }
+.aurora i:nth-child(3) { background: #172554; bottom: -260px; left: 30%; animation-delay: -12s; opacity: .12; }
 @keyframes drift { to { transform: translate(60px, 40px) scale(1.15); } }
 .grain {
   position: fixed; inset: 0; z-index: 0; pointer-events: none;
